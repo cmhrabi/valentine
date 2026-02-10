@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap');
+
+:root {
+  font-family: 'Dancing Script', cursive;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(135deg, #e8a0bf, #d4577a, #c2185b);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: auto;
+}
